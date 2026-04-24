@@ -1,0 +1,35 @@
+@media (min-width: 768px) {
+    h1 {
+        font-size: 2em;
+    }
+
+    #charsets {
+        grid-template-columns: 125px 100px;
+        font-size: 1.5em;
+    }
+
+    #gen-lenght {
+        font-size: 1.5em;
+    }
+
+    label[for="gen-lenght"] {
+        font-size: 1.5em;
+    }
+
+    #submit-generation {
+        height: 50px;
+        font-size: 1.5em;
+    }
+
+    #generation-output {
+        font-size: 1.5em;
+    }
+
+    #copy-output {
+        font-size: 1.5em;
+    }
+
+    #output-div h2 {
+        font-size: 1.75em;
+    }
+}

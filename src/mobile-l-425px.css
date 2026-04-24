@@ -1,0 +1,9 @@
+@media (min-width: 425px) {
+    #generation-output-div {
+        grid-template-columns: 300px 80px;
+    }
+
+    #submit-generation {
+        max-width: 380px;
+    }
+}

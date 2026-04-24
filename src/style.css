@@ -24,6 +24,7 @@ main {
 }
 
 section {
+    max-width: 382px;
     width: 90%;
     padding: 10px;
     border-radius: 20px;
@@ -116,4 +117,10 @@ label[for="gen-lenght"] {
     font-size: 1.25em;
     margin-bottom: 5px;
     text-align: center;
+}
+
+a {
+    color: var(--button-color);
+    font-weight: bold;
+    text-decoration: none;
 }
