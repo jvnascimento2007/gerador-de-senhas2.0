@@ -21,19 +21,22 @@
                     <label for="charset-symbols">Símbolos</label>
                     <input type="checkbox" name="charset-symbols" id="charset-symbols">
                 </fieldset>
-                <input type="number" name="gen-lenght" id="gen-lenght" min="1" value="16">
+                <span id="gen-lenght-span">
+                    <label for="gen-lenght">Tamanho:</label>
+                    <input type="number" name="gen-lenght" id="gen-lenght" min="1" value="16">
+                </span>
                 <button id="submit-generation">Gerar Senha</button>
             </div>
             <div id="output-div">
+                <h2>Senha gerada:</h2>
                 <div id="generation-output-div">
-                    <div id="generation-output">
-
-                    </div>
+                    <input type="text" name="generation-output" id="generation-output" readonly>
                     <button id="copy-output">Copiar</button>
                 </div>
             </div>
         </section>
         <p>Desenvolvidor por <a href="https://github.com/jvnascimento2007">João Nascimento</a></p>
     </main>
+    <script type="module" src="/src/main.js"></script>
 </body>
 </html>
