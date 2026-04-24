@@ -8,9 +8,9 @@ bun install
 ```
 2. Execute o ambiente de desenvolvimento
 ```terminal
-bun dev
+bun run dev
 ```
 3. Faça o build do frontend
 ```terminal
-bun build
+bun run build
 ```
