@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Senhas 2.0</title>
+</head>
+<body>
+    <main>
+        <section>
+            <h1>Gerador de Senhas 2.0</h1>
+            <div id="input-div">
+                <fieldset id="charsets">
+                    <legend>Grupos de caracteres</legend>
+                    <label for="charset-lowercase">Minúsculas</label>
+                    <input type="checkbox" name="charset-letter" id="charset-lowercase">
+                    <label for="charset-uppercase">Maiúsculas</label>
+                    <input type="checkbox" name="charset-letter" id="charset-uppercase">
+                    <label for="charset-numbers">Números</label>
+                    <input type="checkbox" name="charset-numbers" id="charset-numbers">
+                    <label for="charset-symbols">Símbolos</label>
+                    <input type="checkbox" name="charset-symbols" id="charset-symbols">
+                </fieldset>
+                <input type="number" name="gen-lenght" id="gen-lenght" min="1" value="16">
+                <button id="submit-generation">Gerar Senha</button>
+            </div>
+            <div id="output-div">
+                <div id="generation-output-div">
+                    <div id="generation-output">
+
+                    </div>
+                    <button id="copy-output">Copiar</button>
+                </div>
+            </div>
+        </section>
+        <p>Desenvolvidor por <a href="https://github.com/jvnascimento2007">João Nascimento</a></p>
+    </main>
+</body>
+</html>
